@@ -1,0 +1,9 @@
+{
+  "name": "鲨鱼记账",
+  "short_name": "记账",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#f5f5f5",
+  "theme_color": "#4dabf7",
+  "description": "简洁好用的个人记账工具"
+}

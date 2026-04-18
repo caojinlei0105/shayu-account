@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>鲨鱼记账</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="鲨鱼记账">
+</head>
+<body>
+
+  <!-- 记账页 -->
+  <div class="page" id="page-book"></div>
+
+  <!-- 账单页 -->
+  <div class="page" id="page-bill"></div>
+
+  <!-- 统计页 -->
+  <div class="page" id="page-stats"></div>
+
+  <!-- 预算页 -->
+  <div class="page" id="page-budget"></div>
+
+  <!-- 导入页 -->
+  <div class="page" id="page-import"></div>
+
+  <!-- 设置页 -->
+  <div class="page" id="page-settings"></div>
+
+  <!-- 底部导航 -->
+  <nav class="tab-bar">
+    <a class="tab active" data-page="book"><span class="tab-icon">✏️</span>记账</a>
+    <a class="tab" data-page="bill"><span class="tab-icon">📋</span>账单</a>
+    <a class="tab" data-page="stats"><span class="tab-icon">📊</span>统计</a>
+    <a class="tab" data-page="import"><span class="tab-icon">📥</span>导入</a>
+    <a class="tab" data-page="settings"><span class="tab-icon">⚙️</span>设置</a>
+  </nav>
+
+  <!-- 编辑弹窗 -->
+  <div class="modal-overlay" id="edit-modal">
+    <div class="modal">
+      <h3>编辑记录</h3>
+      <input type="number" id="edit-amount" placeholder="金额" step="0.01" />
+      <input type="text" id="edit-note" placeholder="备注" />
+      <div class="modal-btns">
+        <button class="btn-cancel" onclick="App.closeModal()">取消</button>
+        <button class="btn-confirm" onclick="App.confirmEdit()">保存</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/parser.js"></script>
+  <script src="js/stats.js"></script>
+  <script src="js/telegram-bridge.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
