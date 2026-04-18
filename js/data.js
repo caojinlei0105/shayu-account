@@ -12,6 +12,7 @@ const CATEGORIES = {
     { id: 'clothes',    name: '服饰',  icon: '👔' },
     { id: 'beauty',     name: '美容',  icon: '💄' },
     { id: 'gift',       name: '人情',  icon: '🎁' },
+    { id: 'entertain',  name: '招待',  icon: '🍻' },
     { id: 'pet',        name: '宠物',  icon: '🐱' },
     { id: 'other_exp',  name: '其他',  icon: '📌' },
   ],
@@ -74,8 +75,12 @@ const AI_CATEGORY_RULES = {
     name: '美容'
   },
   gift: {
-    keywords: ['红包','转账','礼','份子','结婚','生日','请客','借','还',' redpacket','gift','wedding','birthday'],
+    keywords: ['红包','转账','礼','份子','结婚','生日','借','还',' redpacket','gift','wedding','birthday'],
     name: '人情'
+  },
+  entertain: {
+    keywords: ['招待','请客','宴请','聚餐','应酬','接待','饭局','商务','酒局','k歌','洗浴','按摩','ktv','宴席','酒席','招待费','接待费'],
+    name: '招待'
   },
   pet: {
     keywords: ['猫','狗','宠物','猫粮','狗粮','宠物医院','宠物店',' pet','cat','dog','veterinary','pet food'],
