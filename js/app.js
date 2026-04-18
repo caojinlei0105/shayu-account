@@ -483,6 +483,10 @@ const App = {
           <span class="si-label">📄 导出数据（CSV）</span>
           <span class="si-value">${total} 条记录</span>
         </div>
+        <div class="setting-item" onclick="App.loadPresetData()">
+          <span class="si-label">📥 加载预置账单（1-3月）</span>
+          <span class="si-value">166 条</span>
+        </div>
         <div class="setting-item" onclick="App.clearData()">
           <span class="si-label">🗑️ 清空所有数据</span>
         </div>
@@ -491,6 +495,25 @@ const App = {
         🦈 鲨鱼记账 · 数据存储在本地浏览器
       </div>
     `;
+  },
+
+  // 加载预置导入数据（从同域 import-data.json）
+  loadPresetData() {
+    this.toast('正在加载...');
+    fetch('./import-data.json')
+      .then(r => { if (!r.ok) throw new Error('文件不存在'); return r.json(); })
+      .then(data => {
+        const result = DB.importJSON(data);
+        const meta = data.meta || {};
+        this.toast(`成功导入 ${result.added} 条记录`);
+        this.renderSettingsPage();
+        this.renderBillPage();
+        this.renderStatsPage();
+        this.renderBudgetPage();
+      })
+      .catch(err => {
+        this.toast('加载失败：' + err.message);
+      });
   },
 
   exportCSV() {

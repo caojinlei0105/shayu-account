@@ -1,0 +1,1672 @@
+{
+  "records": [
+    {
+      "id": "mo4d7ttdzs7i8h1",
+      "type": "expense",
+      "amount": 146,
+      "category": "gift",
+      "note": "回家买菜",
+      "date": "2026-01-01T17:06:31.000Z",
+      "createdAt": 1776518451122,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdt3qq2u2",
+      "type": "expense",
+      "amount": 235,
+      "category": "gift",
+      "note": "和宇铭暖暖万达玩",
+      "date": "2026-01-01T21:32:10.999Z",
+      "createdAt": 1776518451123,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdpo1s7p3",
+      "type": "expense",
+      "amount": 200,
+      "category": "phone",
+      "note": "移动充值",
+      "date": "2026-01-02T10:33:11.999Z",
+      "createdAt": 1776518451124,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdo0jlhr4",
+      "type": "expense",
+      "amount": 7,
+      "category": "other_exp",
+      "note": "收钱码收款",
+      "date": "2026-01-03T17:14:19.999Z",
+      "createdAt": 1776518451125,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdrgbo8i5",
+      "type": "expense",
+      "amount": 50,
+      "category": "phone",
+      "note": "联通充值",
+      "date": "2026-01-03T17:16:48.000Z",
+      "createdAt": 1776518451126,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd5hghw46",
+      "type": "expense",
+      "amount": 14.74,
+      "category": "food",
+      "note": "早饭",
+      "date": "2026-01-04T07:02:11.000Z",
+      "createdAt": 1776518451127,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdrpbvg87",
+      "type": "expense",
+      "amount": 169,
+      "category": "shopping",
+      "note": "被子",
+      "date": "2026-01-05T15:30:11.999Z",
+      "createdAt": 1776518451128,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdb6qfmg8",
+      "type": "expense",
+      "amount": 317.5,
+      "category": "food",
+      "note": "山姆蔬菜调料",
+      "date": "2026-01-05T19:41:08.000Z",
+      "createdAt": 1776518451129,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd2u9rf09",
+      "type": "expense",
+      "amount": 19,
+      "category": "medical",
+      "note": "keep健身",
+      "date": "2026-01-06T12:25:49.999Z",
+      "createdAt": 1776518451130,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttduadfqm10",
+      "type": "expense",
+      "amount": 18,
+      "category": "food",
+      "note": "晚饭",
+      "date": "2026-01-06T18:41:42.999Z",
+      "createdAt": 1776518451131,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdrtl9np11",
+      "type": "expense",
+      "amount": 71.9,
+      "category": "beauty",
+      "note": "美容剪发",
+      "date": "2026-01-06T19:24:53.000Z",
+      "createdAt": 1776518451132,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd0un0lo12",
+      "type": "expense",
+      "amount": 188,
+      "category": "fun",
+      "note": "购物茶叶",
+      "date": "2026-01-07T12:37:45.000Z",
+      "createdAt": 1776518451133,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdv7jijb13",
+      "type": "expense",
+      "amount": 32,
+      "category": "gift",
+      "note": "上海格科买咖啡",
+      "date": "2026-01-07T14:23:00.999Z",
+      "createdAt": 1776518451134,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd6e5wmo14",
+      "type": "expense",
+      "amount": 79,
+      "category": "clothes",
+      "note": "上海买口罩",
+      "date": "2026-01-07T19:22:50.999Z",
+      "createdAt": 1776518451135,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdlen3y815",
+      "type": "expense",
+      "amount": 2256,
+      "category": "clothes",
+      "note": "买衣服",
+      "date": "2026-01-08T19:35:45.999Z",
+      "createdAt": 1776518451136,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdiwkyv716",
+      "type": "expense",
+      "amount": 20,
+      "category": "transport",
+      "note": "小区停车费",
+      "date": "2026-01-09T08:40:25.999Z",
+      "createdAt": 1776518451137,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd88z34i17",
+      "type": "expense",
+      "amount": 20,
+      "category": "transport",
+      "note": "打车费",
+      "date": "2026-01-10T03:19:19.000Z",
+      "createdAt": 1776518451138,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdwby6uj18",
+      "type": "expense",
+      "amount": 10.5,
+      "category": "food",
+      "note": "早餐",
+      "date": "2026-01-12T07:09:31.000Z",
+      "createdAt": 1776518451139,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdf3mnz919",
+      "type": "expense",
+      "amount": 1342,
+      "category": "transport",
+      "note": "1月份探亲",
+      "date": "2026-01-13T13:44:01.000Z",
+      "createdAt": 1776518451140,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdhwg2sm20",
+      "type": "expense",
+      "amount": 68.4,
+      "category": "food",
+      "note": "上海出差午饭",
+      "date": "2026-01-14T11:43:10.000Z",
+      "createdAt": 1776518451141,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdh3kwap21",
+      "type": "expense",
+      "amount": 50,
+      "category": "house",
+      "note": "安兴电费",
+      "date": "2026-01-14T20:24:32.000Z",
+      "createdAt": 1776518451142,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdxqxoor22",
+      "type": "expense",
+      "amount": 551,
+      "category": "gift",
+      "note": "和晓东东北小馆吃饭",
+      "date": "2026-01-15T18:04:54.000Z",
+      "createdAt": 1776518451143,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdl6068t23",
+      "type": "expense",
+      "amount": 7602,
+      "category": "gift",
+      "note": "和晓东唱歌",
+      "date": "2026-01-16T00:14:25.999Z",
+      "createdAt": 1776518451144,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdkkjs9k24",
+      "type": "expense",
+      "amount": 103,
+      "category": "food",
+      "note": "家里买菜",
+      "date": "2026-01-17T09:35:27.999Z",
+      "createdAt": 1776518451145,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdpeh6gd25",
+      "type": "expense",
+      "amount": 45.16,
+      "category": "food",
+      "note": "宿舍买菜",
+      "date": "2026-01-18T19:27:55.999Z",
+      "createdAt": 1776518451146,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd77s2qt26",
+      "type": "expense",
+      "amount": 29.9,
+      "category": "food",
+      "note": "早饭",
+      "date": "2026-01-19T07:15:22.000Z",
+      "createdAt": 1776518451147,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdy4czmd27",
+      "type": "expense",
+      "amount": 170,
+      "category": "shopping",
+      "note": "chatgpt",
+      "date": "2026-01-19T14:58:47.000Z",
+      "createdAt": 1776518451148,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdm8gpja28",
+      "type": "expense",
+      "amount": 351.4,
+      "category": "gift",
+      "note": "和刘总庆伟第二场",
+      "date": "2026-01-19T23:15:54.000Z",
+      "createdAt": 1776518451149,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd40xlc929",
+      "type": "expense",
+      "amount": 56.7,
+      "category": "food",
+      "note": "宿舍蔬菜",
+      "date": "2026-01-20T19:54:34.000Z",
+      "createdAt": 1776518451150,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdloki7730",
+      "type": "expense",
+      "amount": 780,
+      "category": "gift",
+      "note": "和刘总等去酒吧喝酒",
+      "date": "2026-01-20T21:12:26.000Z",
+      "createdAt": 1776518451151,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdwavq3d31",
+      "type": "expense",
+      "amount": 674,
+      "category": "gift",
+      "note": "和晓东招待同学",
+      "date": "2026-01-22T14:29:07.999Z",
+      "createdAt": 1776518451152,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdswwauj32",
+      "type": "expense",
+      "amount": 670,
+      "category": "gift",
+      "note": "和建元总招待李德龙",
+      "date": "2026-01-23T22:33:57.000Z",
+      "createdAt": 1776518451153,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdfhohfj33",
+      "type": "expense",
+      "amount": 35.5,
+      "category": "other_exp",
+      "note": "团建费用",
+      "date": "2026-01-24T15:56:05.000Z",
+      "createdAt": 1776518451154,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd5vq6zv34",
+      "type": "expense",
+      "amount": 58,
+      "category": "beauty",
+      "note": "剪发",
+      "date": "2026-01-25T17:25:02.000Z",
+      "createdAt": 1776518451155,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdfbr2ce35",
+      "type": "expense",
+      "amount": 371.02,
+      "category": "food",
+      "note": "和浙皖会吃火锅",
+      "date": "2026-01-25T19:54:00.000Z",
+      "createdAt": 1776518451156,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd4g18sq36",
+      "type": "expense",
+      "amount": 346.5,
+      "category": "medical",
+      "note": "身体复查",
+      "date": "2026-01-27T07:43:51.000Z",
+      "createdAt": 1776518451157,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd5dlx9q37",
+      "type": "expense",
+      "amount": 2000,
+      "category": "gift",
+      "note": "给孩子老师买卡",
+      "date": "2026-01-27T15:18:29.999Z",
+      "createdAt": 1776518451158,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdl802i038",
+      "type": "expense",
+      "amount": 38.94,
+      "category": "other_exp",
+      "note": "唱歌点歌",
+      "date": "2026-01-28T01:59:51.000Z",
+      "createdAt": 1776518451159,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdisqouq39",
+      "type": "expense",
+      "amount": 28,
+      "category": "food",
+      "note": "晚饭",
+      "date": "2026-01-28T18:02:59.000Z",
+      "createdAt": 1776518451160,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdrd9zkl40",
+      "type": "expense",
+      "amount": 35.7,
+      "category": "medical",
+      "note": "买药马应龙",
+      "date": "2026-01-28T18:57:14.999Z",
+      "createdAt": 1776518451161,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdke4egd41",
+      "type": "expense",
+      "amount": 29.38,
+      "category": "other_exp",
+      "note": "往家寄送东西",
+      "date": "2026-01-29T12:07:48.000Z",
+      "createdAt": 1776518451162,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd4oc75l42",
+      "type": "expense",
+      "amount": 22859.7,
+      "category": "gift",
+      "note": "招待华星光电和TCL中环",
+      "date": "2026-01-29T21:13:16.000Z",
+      "createdAt": 1776518451163,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdrme1th43",
+      "type": "expense",
+      "amount": 36,
+      "category": "food",
+      "note": "早饭",
+      "date": "2026-01-30T08:28:03.000Z",
+      "createdAt": 1776518451164,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd1c0kdc44",
+      "type": "expense",
+      "amount": 353,
+      "category": "transport",
+      "note": "1月份探亲",
+      "date": "2026-01-30T11:11:32.000Z",
+      "createdAt": 1776518451165,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdvrqvhc45",
+      "type": "expense",
+      "amount": 200,
+      "category": "phone",
+      "note": "移动充值",
+      "date": "2026-01-30T12:33:05.999Z",
+      "createdAt": 1776518451166,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdp7asp446",
+      "type": "expense",
+      "amount": 22.5,
+      "category": "food",
+      "note": "和宇铭等买水",
+      "date": "2026-01-31T16:03:25.999Z",
+      "createdAt": 1776518451167,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdugg90s47",
+      "type": "expense",
+      "amount": 44.72,
+      "category": "food",
+      "note": "和媳妇夜宵饸饹面",
+      "date": "2026-01-31T22:53:57.999Z",
+      "createdAt": 1776518451168,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd68g3jb48",
+      "type": "expense",
+      "amount": 22,
+      "category": "food",
+      "note": "家人早饭破包子",
+      "date": "2026-02-01T09:51:46.000Z",
+      "createdAt": 1776518451169,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd3m3c5849",
+      "type": "expense",
+      "amount": 99.74,
+      "category": "gift",
+      "note": "媳妇充值",
+      "date": "2026-02-01T11:47:06.999Z",
+      "createdAt": 1776518451170,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdou5q4e50",
+      "type": "expense",
+      "amount": 193,
+      "category": "gift",
+      "note": "和孩子媳妇买玩具",
+      "date": "2026-02-01T12:15:01.999Z",
+      "createdAt": 1776518451171,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdhhz70t51",
+      "type": "expense",
+      "amount": 3,
+      "category": "transport",
+      "note": "万达停车费",
+      "date": "2026-02-01T12:27:05.000Z",
+      "createdAt": 1776518451172,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdcovg5552",
+      "type": "expense",
+      "amount": 265.1,
+      "category": "gift",
+      "note": "和庆伟及谢军吃饭",
+      "date": "2026-02-01T21:52:48.000Z",
+      "createdAt": 1776518451173,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd37b16n53",
+      "type": "expense",
+      "amount": 2000,
+      "category": "gift",
+      "note": "给媳妇领导买卡",
+      "date": "2026-02-02T11:20:44.000Z",
+      "createdAt": 1776518451174,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdl2p6zd54",
+      "type": "expense",
+      "amount": 79.37,
+      "category": "gift",
+      "note": "刘猛买感冒药",
+      "date": "2026-02-02T20:32:46.999Z",
+      "createdAt": 1776518451175,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdv55yb955",
+      "type": "expense",
+      "amount": 50,
+      "category": "gift",
+      "note": "早餐",
+      "date": "2026-02-03T07:57:37.999Z",
+      "createdAt": 1776518451176,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdzjdmuf56",
+      "type": "expense",
+      "amount": 405,
+      "category": "gift",
+      "note": "招待rock",
+      "date": "2026-02-03T13:02:42.999Z",
+      "createdAt": 1776518451177,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdbs6oj757",
+      "type": "expense",
+      "amount": 60,
+      "category": "gift",
+      "note": "招待Andy就配方累产品交流",
+      "date": "2026-02-03T13:25:36.999Z",
+      "createdAt": 1776518451178,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdaq334o58",
+      "type": "expense",
+      "amount": 36,
+      "category": "food",
+      "note": "午饭",
+      "date": "2026-02-03T14:46:31.000Z",
+      "createdAt": 1776518451179,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdf47e6659",
+      "type": "expense",
+      "amount": 1314,
+      "category": "gift",
+      "note": "和刘总庆伟日料",
+      "date": "2026-02-03T22:21:01.000Z",
+      "createdAt": 1776518451180,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttds0x55560",
+      "type": "expense",
+      "amount": 18.71,
+      "category": "gift",
+      "note": "媳妇亲情卡",
+      "date": "2026-02-04T07:00:28.999Z",
+      "createdAt": 1776518451181,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd6n3p0761",
+      "type": "expense",
+      "amount": 16188,
+      "category": "gift",
+      "note": "刘总过年送礼",
+      "date": "2026-02-04T12:20:58.000Z",
+      "createdAt": 1776518451182,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd7g9r4062",
+      "type": "expense",
+      "amount": 50,
+      "category": "phone",
+      "note": "联通手机充值",
+      "date": "2026-02-04T12:31:04.000Z",
+      "createdAt": 1776518451183,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdhf9qdg63",
+      "type": "expense",
+      "amount": 188.32,
+      "category": "gift",
+      "note": "媳妇亲情卡",
+      "date": "2026-02-05T07:29:42.000Z",
+      "createdAt": 1776518451184,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdx286be64",
+      "type": "expense",
+      "amount": 40,
+      "category": "food",
+      "note": "和庆伟早饭",
+      "date": "2026-02-05T10:04:46.000Z",
+      "createdAt": 1776518451185,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdnhhffa65",
+      "type": "expense",
+      "amount": 420,
+      "category": "gift",
+      "note": "庆伟茶具",
+      "date": "2026-02-05T14:36:18.999Z",
+      "createdAt": 1776518451186,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd84tte766",
+      "type": "expense",
+      "amount": 32,
+      "category": "food",
+      "note": "和庆伟早饭",
+      "date": "2026-02-07T10:50:55.999Z",
+      "createdAt": 1776518451187,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd05tftu67",
+      "type": "expense",
+      "amount": 110,
+      "category": "gift",
+      "note": "腾势充电",
+      "date": "2026-02-07T23:17:27.000Z",
+      "createdAt": 1776518451188,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdfuzpw368",
+      "type": "expense",
+      "amount": 183,
+      "category": "food",
+      "note": "南京和刘总等早饭",
+      "date": "2026-02-08T09:57:37.000Z",
+      "createdAt": 1776518451189,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdbf3e4t69",
+      "type": "expense",
+      "amount": 700,
+      "category": "gift",
+      "note": "南京买鸭子",
+      "date": "2026-02-08T10:54:30.000Z",
+      "createdAt": 1776518451190,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd7lqfjk70",
+      "type": "expense",
+      "amount": 56,
+      "category": "gift",
+      "note": "腾势回山东充电",
+      "date": "2026-02-08T13:26:15.999Z",
+      "createdAt": 1776518451191,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdo5qovw71",
+      "type": "expense",
+      "amount": 70,
+      "category": "gift",
+      "note": "腾势补轮胎",
+      "date": "2026-02-08T20:22:02.000Z",
+      "createdAt": 1776518451192,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdl2bc2172",
+      "type": "expense",
+      "amount": 50,
+      "category": "house",
+      "note": "家里电费",
+      "date": "2026-02-08T20:26:31.000Z",
+      "createdAt": 1776518451193,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdbu2lvv73",
+      "type": "expense",
+      "amount": 5,
+      "category": "gift",
+      "note": "孩子早餐",
+      "date": "2026-02-09T07:58:54.999Z",
+      "createdAt": 1776518451194,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd5ejtre74",
+      "type": "expense",
+      "amount": 438,
+      "category": "food",
+      "note": "东营川菜和刘总等吃午饭",
+      "date": "2026-02-09T12:48:06.999Z",
+      "createdAt": 1776518451195,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdv4ozab75",
+      "type": "expense",
+      "amount": 1618,
+      "category": "gift",
+      "note": "过年崔志强寄送礼物",
+      "date": "2026-02-09T17:07:44.000Z",
+      "createdAt": 1776518451196,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdsopckk76",
+      "type": "expense",
+      "amount": 223,
+      "category": "gift",
+      "note": "和刘总洗脚",
+      "date": "2026-02-09T18:15:18.000Z",
+      "createdAt": 1776518451197,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd9kvbdc77",
+      "type": "expense",
+      "amount": 4356,
+      "category": "gift",
+      "note": "刘总给礼品",
+      "date": "2026-02-09T19:07:23.000Z",
+      "createdAt": 1776518451198,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdtpzc3e78",
+      "type": "expense",
+      "amount": 1330,
+      "category": "food",
+      "note": "和广森等东营吃饭王八",
+      "date": "2026-02-09T21:15:31.000Z",
+      "createdAt": 1776518451199,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd5zrwcp79",
+      "type": "expense",
+      "amount": 146.5,
+      "category": "food",
+      "note": "和庆伟夜宵",
+      "date": "2026-02-10T00:24:20.999Z",
+      "createdAt": 1776518451200,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd3l80nw80",
+      "type": "expense",
+      "amount": 30,
+      "category": "food",
+      "note": "星巴克啡快",
+      "date": "2026-02-10T11:48:15.000Z",
+      "createdAt": 1776518451201,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdsufrwv81",
+      "type": "expense",
+      "amount": 1422,
+      "category": "gift",
+      "note": "刘总回去礼物",
+      "date": "2026-02-10T18:00:43.000Z",
+      "createdAt": 1776518451202,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdpcjvdm82",
+      "type": "expense",
+      "amount": 972,
+      "category": "gift",
+      "note": "陈庆礼品",
+      "date": "2026-02-11T09:29:05.000Z",
+      "createdAt": 1776518451203,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd3y8ksj83",
+      "type": "expense",
+      "amount": 600,
+      "category": "gift",
+      "note": "陈庆礼品",
+      "date": "2026-02-11T09:32:03.999Z",
+      "createdAt": 1776518451204,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdctmys284",
+      "type": "expense",
+      "amount": 25,
+      "category": "transport",
+      "note": "青岛出差  高速费",
+      "date": "2026-02-11T10:59:50.000Z",
+      "createdAt": 1776518451205,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdf7l7uz85",
+      "type": "expense",
+      "amount": 86.29,
+      "category": "transport",
+      "note": "青岛出差     高速费",
+      "date": "2026-02-11T12:41:56.999Z",
+      "createdAt": 1776518451206,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd9iahfe86",
+      "type": "expense",
+      "amount": 57,
+      "category": "food",
+      "note": "午饭",
+      "date": "2026-02-11T13:11:03.999Z",
+      "createdAt": 1776518451207,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd7dat7v87",
+      "type": "expense",
+      "amount": 1152,
+      "category": "gift",
+      "note": "李华建礼品",
+      "date": "2026-02-11T16:31:31.999Z",
+      "createdAt": 1776518451208,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd0r09ke88",
+      "type": "expense",
+      "amount": 85.5,
+      "category": "transport",
+      "note": "青岛出差高速费",
+      "date": "2026-02-11T17:53:32.999Z",
+      "createdAt": 1776518451209,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdalvmp589",
+      "type": "expense",
+      "amount": 29,
+      "category": "food",
+      "note": "午饭",
+      "date": "2026-02-12T11:23:11.000Z",
+      "createdAt": 1776518451210,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdefhiza90",
+      "type": "expense",
+      "amount": 32040,
+      "category": "gift",
+      "note": "过年礼品茅台酒",
+      "date": "2026-02-12T12:17:24.999Z",
+      "createdAt": 1776518451211,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdi4uqfh91",
+      "type": "expense",
+      "amount": 3660,
+      "category": "gift",
+      "note": "过年礼品驴肉",
+      "date": "2026-02-12T13:05:13.000Z",
+      "createdAt": 1776518451212,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd8qxybw92",
+      "type": "expense",
+      "amount": 600,
+      "category": "gift",
+      "note": "过年礼品烧鹅",
+      "date": "2026-02-12T13:11:07.000Z",
+      "createdAt": 1776518451213,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdjj6pb393",
+      "type": "expense",
+      "amount": 994,
+      "category": "gift",
+      "note": "过年礼品王国志",
+      "date": "2026-02-12T16:30:52.999Z",
+      "createdAt": 1776518451214,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdhkjcr594",
+      "type": "expense",
+      "amount": 353.96,
+      "category": "transport",
+      "note": "青岛出差加油",
+      "date": "2026-02-12T17:25:04.999Z",
+      "createdAt": 1776518451215,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd9p52hl95",
+      "type": "expense",
+      "amount": 41,
+      "category": "food",
+      "note": "晚饭",
+      "date": "2026-02-12T18:27:13.999Z",
+      "createdAt": 1776518451216,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdcqcw2l96",
+      "type": "expense",
+      "amount": 137,
+      "category": "gift",
+      "note": "和老二孩子万达玩",
+      "date": "2026-02-14T12:39:41.000Z",
+      "createdAt": 1776518451217,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttduoxani97",
+      "type": "expense",
+      "amount": 340,
+      "category": "gift",
+      "note": "给媳妇买花",
+      "date": "2026-02-14T17:49:18.999Z",
+      "createdAt": 1776518451218,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdw4zgoc98",
+      "type": "expense",
+      "amount": 3780,
+      "category": "gift",
+      "note": "过年礼品",
+      "date": "2026-02-14T19:39:13.999Z",
+      "createdAt": 1776518451219,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd75knb899",
+      "type": "expense",
+      "amount": 389.5,
+      "category": "food",
+      "note": "和陈斌吃饭",
+      "date": "2026-02-14T19:41:51.000Z",
+      "createdAt": 1776518451220,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdnzy1ju100",
+      "type": "expense",
+      "amount": 8,
+      "category": "other_exp",
+      "note": "怪兽充电宝",
+      "date": "2026-02-14T19:43:39.000Z",
+      "createdAt": 1776518451221,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdtamou7101",
+      "type": "expense",
+      "amount": 17.5,
+      "category": "food",
+      "note": "午饭买火烧",
+      "date": "2026-02-15T13:49:08.999Z",
+      "createdAt": 1776518451222,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdq8mija102",
+      "type": "expense",
+      "amount": 506.5,
+      "category": "other_exp",
+      "note": "回程车票",
+      "date": "2026-02-15T19:31:25.000Z",
+      "createdAt": 1776518451223,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd5a4sdu103",
+      "type": "expense",
+      "amount": 9.9,
+      "category": "food",
+      "note": "咖啡",
+      "date": "2026-02-16T10:15:18.999Z",
+      "createdAt": 1776518451224,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdlrab5m104",
+      "type": "expense",
+      "amount": 13111,
+      "category": "gift",
+      "note": "过年聚会",
+      "date": "2026-02-17T14:51:54.000Z",
+      "createdAt": 1776518451225,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdfrqy97105",
+      "type": "expense",
+      "amount": 105.45,
+      "category": "food",
+      "note": "家人晚饭火锅买食材",
+      "date": "2026-02-17T18:39:07.999Z",
+      "createdAt": 1776518451226,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdryttcd106",
+      "type": "expense",
+      "amount": 152.9,
+      "category": "food",
+      "note": "晚饭青阳炒鸡",
+      "date": "2026-02-21T18:49:05.999Z",
+      "createdAt": 1776518451227,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdahe0my107",
+      "type": "expense",
+      "amount": 11.74,
+      "category": "food",
+      "note": "咖啡",
+      "date": "2026-02-22T14:14:51.999Z",
+      "createdAt": 1776518451228,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdunn53d108",
+      "type": "expense",
+      "amount": 37.9,
+      "category": "food",
+      "note": "晚饭",
+      "date": "2026-02-22T22:08:07.999Z",
+      "createdAt": 1776518451229,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdnathkf109",
+      "type": "expense",
+      "amount": 7.5,
+      "category": "food",
+      "note": "买水",
+      "date": "2026-02-23T16:52:57.000Z",
+      "createdAt": 1776518451230,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd2bup21110",
+      "type": "expense",
+      "amount": 170,
+      "category": "shopping",
+      "note": "chatgpt",
+      "date": "2026-02-24T10:51:03.000Z",
+      "createdAt": 1776518451231,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdx82hsq111",
+      "type": "expense",
+      "amount": 388,
+      "category": "food",
+      "note": "和刘猛等五人晚饭",
+      "date": "2026-02-24T19:54:34.000Z",
+      "createdAt": 1776518451232,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdxm9rwj112",
+      "type": "expense",
+      "amount": 50,
+      "category": "house",
+      "note": "电费",
+      "date": "2026-02-24T20:24:44.999Z",
+      "createdAt": 1776518451233,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdg4urxv113",
+      "type": "expense",
+      "amount": 34.8,
+      "category": "shopping",
+      "note": "Open claw",
+      "date": "2026-02-25T09:53:45.000Z",
+      "createdAt": 1776518451234,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdgupjfe114",
+      "type": "expense",
+      "amount": 10800,
+      "category": "gift",
+      "note": "刘总买酒",
+      "date": "2026-02-25T16:07:19.000Z",
+      "createdAt": 1776518451235,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdlqhdi2115",
+      "type": "expense",
+      "amount": 73,
+      "category": "food",
+      "note": "刘总家吃饭买熟食",
+      "date": "2026-02-25T18:16:52.999Z",
+      "createdAt": 1776518451236,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdb58ff6116",
+      "type": "expense",
+      "amount": 129.9,
+      "category": "gift",
+      "note": "亲情卡",
+      "date": "2026-02-25T21:02:50.000Z",
+      "createdAt": 1776518451237,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdc5p73n117",
+      "type": "expense",
+      "amount": 3876.61,
+      "category": "shopping",
+      "note": "Open claw",
+      "date": "2026-02-26T08:37:00.000Z",
+      "createdAt": 1776518451238,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdmsyeyl118",
+      "type": "expense",
+      "amount": 11230,
+      "category": "gift",
+      "note": "刘总泡酒费用",
+      "date": "2026-02-26T19:03:24.000Z",
+      "createdAt": 1776518451239,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttda2qid2119",
+      "type": "expense",
+      "amount": 1392,
+      "category": "gift",
+      "note": "和刘总晓东日料",
+      "date": "2026-02-26T20:25:22.000Z",
+      "createdAt": 1776518451240,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd1o2lsn120",
+      "type": "expense",
+      "amount": 598,
+      "category": "gift",
+      "note": "给爸爸买药",
+      "date": "2026-02-26T20:54:14.000Z",
+      "createdAt": 1776518451241,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd7ll4t0121",
+      "type": "expense",
+      "amount": 3.5,
+      "category": "food",
+      "note": "早饭",
+      "date": "2026-02-27T08:08:28.000Z",
+      "createdAt": 1776518451242,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd5s0b9n122",
+      "type": "expense",
+      "amount": 600,
+      "category": "shopping",
+      "note": "收钱码收款",
+      "date": "2026-02-27T18:03:09.000Z",
+      "createdAt": 1776518451243,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdczgaqo123",
+      "type": "expense",
+      "amount": 358.7,
+      "category": "shopping",
+      "note": "给媳妇买山姆早饭",
+      "date": "2026-02-28T08:48:42.000Z",
+      "createdAt": 1776518451244,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdrwl2kj124",
+      "type": "expense",
+      "amount": 34.8,
+      "category": "shopping",
+      "note": "Openclaw充值",
+      "date": "2026-02-28T15:01:04.999Z",
+      "createdAt": 1776518451245,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdaawj4i125",
+      "type": "expense",
+      "amount": 69.88,
+      "category": "shopping",
+      "note": "Openclaw充值",
+      "date": "2026-02-28T15:01:15.999Z",
+      "createdAt": 1776518451246,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdnmdeuf126",
+      "type": "expense",
+      "amount": 3,
+      "category": "other_exp",
+      "note": "充电器",
+      "date": "2026-02-28T21:03:59.000Z",
+      "createdAt": 1776518451247,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd0jdlws127",
+      "type": "expense",
+      "amount": 6.9,
+      "category": "shopping",
+      "note": "Opencalw",
+      "date": "2026-03-01T10:25:08.999Z",
+      "createdAt": 1776518451248,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdvwm2ey128",
+      "type": "expense",
+      "amount": 1361.59,
+      "category": "gift",
+      "note": "南京和刘总等吃饭",
+      "date": "2026-03-01T13:27:05.999Z",
+      "createdAt": 1776518451249,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd2sf0vm129",
+      "type": "expense",
+      "amount": 16,
+      "category": "transport",
+      "note": "南京吃饭后充电",
+      "date": "2026-03-01T15:36:41.999Z",
+      "createdAt": 1776518451250,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdq2b5k6130",
+      "type": "expense",
+      "amount": 7189,
+      "category": "gift",
+      "note": "招待李德龙和去陈超",
+      "date": "2026-03-01T23:06:54.000Z",
+      "createdAt": 1776518451251,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdi6k1f2131",
+      "type": "expense",
+      "amount": 3800,
+      "category": "gift",
+      "note": "mac mining",
+      "date": "2026-03-02T23:06:54.000Z",
+      "createdAt": 1776518451252,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdmon20y132",
+      "type": "expense",
+      "amount": 60,
+      "category": "gift",
+      "note": "拜访长鑫星巴克",
+      "date": "2026-03-03T09:50:14.999Z",
+      "createdAt": 1776518451253,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdmct6yp133",
+      "type": "expense",
+      "amount": 7,
+      "category": "other_exp",
+      "note": "收钱码收款",
+      "date": "2026-03-03T17:01:15.000Z",
+      "createdAt": 1776518451254,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdqpndz0134",
+      "type": "expense",
+      "amount": 50,
+      "category": "phone",
+      "note": "联通手机充值",
+      "date": "2026-03-04T12:15:35.999Z",
+      "createdAt": 1776518451255,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd5pvv5n135",
+      "type": "expense",
+      "amount": 295.02,
+      "category": "gift",
+      "note": "老康合肥住宿",
+      "date": "2026-03-04T19:48:22.999Z",
+      "createdAt": 1776518451256,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdty108h136",
+      "type": "expense",
+      "amount": 726,
+      "category": "gift",
+      "note": "老康合肥吃饭",
+      "date": "2026-03-04T22:24:18.999Z",
+      "createdAt": 1776518451257,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdibwxpq137",
+      "type": "expense",
+      "amount": 105,
+      "category": "transport",
+      "note": "科百特火车票",
+      "date": "2026-03-05T07:32:24.999Z",
+      "createdAt": 1776518451258,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd2x8non138",
+      "type": "expense",
+      "amount": 237,
+      "category": "transport",
+      "note": "火车票",
+      "date": "2026-03-05T07:34:31.000Z",
+      "createdAt": 1776518451259,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdu03p2i139",
+      "type": "expense",
+      "amount": 31.06,
+      "category": "transport",
+      "note": "科百特打车",
+      "date": "2026-03-05T07:57:28.999Z",
+      "createdAt": 1776518451260,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd87gc2i140",
+      "type": "expense",
+      "amount": 19,
+      "category": "food",
+      "note": "晚饭",
+      "date": "2026-03-05T20:04:29.999Z",
+      "createdAt": 1776518451261,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdwq9qbf141",
+      "type": "expense",
+      "amount": 1472,
+      "category": "gift",
+      "note": "和高老师晚饭吃饭",
+      "date": "2026-03-06T20:43:50.000Z",
+      "createdAt": 1776518451262,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdiq60bf142",
+      "type": "expense",
+      "amount": 309,
+      "category": "food",
+      "note": "和媳妇一家人吃烤肉",
+      "date": "2026-03-07T14:16:33.000Z",
+      "createdAt": 1776518451263,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd3o18hp143",
+      "type": "expense",
+      "amount": 93.34,
+      "category": "food",
+      "note": "买菜",
+      "date": "2026-03-08T11:53:50.000Z",
+      "createdAt": 1776518451264,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd8vb9o9144",
+      "type": "expense",
+      "amount": 76.8,
+      "category": "food",
+      "note": "庆伟谢军晚饭",
+      "date": "2026-03-08T20:30:43.999Z",
+      "createdAt": 1776518451265,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd16zt2y145",
+      "type": "expense",
+      "amount": 18,
+      "category": "food",
+      "note": "晚饭",
+      "date": "2026-03-09T18:30:57.999Z",
+      "createdAt": 1776518451266,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd6o9b7m146",
+      "type": "expense",
+      "amount": 83.69,
+      "category": "food",
+      "note": "宿舍买蔬菜",
+      "date": "2026-03-09T19:43:15.000Z",
+      "createdAt": 1776518451267,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdp69bf4147",
+      "type": "expense",
+      "amount": 30,
+      "category": "food",
+      "note": "小柴购超市（京商商贸城店）-美团App-26031011100300001305025940716044",
+      "date": "2026-03-10T09:02:02.999Z",
+      "createdAt": 1776518451268,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdgr0vfw148",
+      "type": "expense",
+      "amount": 1380,
+      "category": "food",
+      "note": "和肖总华尔泰等吃饭",
+      "date": "2026-03-10T20:49:39.000Z",
+      "createdAt": 1776518451269,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdi3lfb4149",
+      "type": "expense",
+      "amount": 150,
+      "category": "gift",
+      "note": "亲情卡",
+      "date": "2026-03-10T21:01:37.000Z",
+      "createdAt": 1776518451270,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd936azf150",
+      "type": "expense",
+      "amount": 18.5,
+      "category": "transport",
+      "note": "打车费",
+      "date": "2026-03-11T02:48:47.999Z",
+      "createdAt": 1776518451271,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdnked0c151",
+      "type": "expense",
+      "amount": 42,
+      "category": "food",
+      "note": "和刘总出差镇江高速午饭",
+      "date": "2026-03-11T12:42:12.000Z",
+      "createdAt": 1776518451272,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdttznis152",
+      "type": "expense",
+      "amount": 768,
+      "category": "transport",
+      "note": "3月份镇江出差九华住宿",
+      "date": "2026-03-11T21:02:58.000Z",
+      "createdAt": 1776518451273,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdz1eeby153",
+      "type": "expense",
+      "amount": 10,
+      "category": "transport",
+      "note": "打车费",
+      "date": "2026-03-12T01:07:50.000Z",
+      "createdAt": 1776518451274,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd2rwnvw154",
+      "type": "expense",
+      "amount": 34,
+      "category": "food",
+      "note": "和刘总夜宵",
+      "date": "2026-03-12T01:09:01.999Z",
+      "createdAt": 1776518451275,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdciyc41155",
+      "type": "expense",
+      "amount": 36.05,
+      "category": "food",
+      "note": "咖啡",
+      "date": "2026-03-12T11:39:27.000Z",
+      "createdAt": 1776518451276,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdxw0u36156",
+      "type": "expense",
+      "amount": 168,
+      "category": "gift",
+      "note": "和刘总镇江吃饭",
+      "date": "2026-03-12T12:16:52.999Z",
+      "createdAt": 1776518451277,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdxltkop157",
+      "type": "expense",
+      "amount": 32,
+      "category": "gift",
+      "note": "招待客户买牛奶",
+      "date": "2026-03-12T18:15:59.999Z",
+      "createdAt": 1776518451278,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdk87krc158",
+      "type": "expense",
+      "amount": 52,
+      "category": "transport",
+      "note": "镇江出差充电 中石化",
+      "date": "2026-03-13T12:31:58.000Z",
+      "createdAt": 1776518451279,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdx3ud24159",
+      "type": "expense",
+      "amount": 50,
+      "category": "house",
+      "note": "家里电费",
+      "date": "2026-03-13T20:24:20.000Z",
+      "createdAt": 1776518451280,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd0uvesy160",
+      "type": "expense",
+      "amount": 905,
+      "category": "gift",
+      "note": "和李德龙老肖吃饭",
+      "date": "2026-03-13T21:11:40.000Z",
+      "createdAt": 1776518451281,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdtzv9bg161",
+      "type": "expense",
+      "amount": 3354,
+      "category": "clothes",
+      "note": "买衣服",
+      "date": "2026-03-14T16:35:18.999Z",
+      "createdAt": 1776518451282,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd7eau8o162",
+      "type": "expense",
+      "amount": 23,
+      "category": "food",
+      "note": "晚饭",
+      "date": "2026-03-16T17:33:39.000Z",
+      "createdAt": 1776518451283,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd8r17va163",
+      "type": "expense",
+      "amount": 29,
+      "category": "shopping",
+      "note": "openclaw",
+      "date": "2026-03-17T12:05:46.999Z",
+      "createdAt": 1776518451284,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdy7kotm164",
+      "type": "expense",
+      "amount": 4,
+      "category": "shopping",
+      "note": "openclaw",
+      "date": "2026-03-17T12:27:18.999Z",
+      "createdAt": 1776518451285,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttd8losva165",
+      "type": "expense",
+      "amount": 775,
+      "category": "shopping",
+      "note": "openclaw",
+      "date": "2026-03-17T13:54:51.999Z",
+      "createdAt": 1776518451286,
+      "source": "import"
+    },
+    {
+      "id": "mo4d7ttdldo5x1166",
+      "type": "expense",
+      "amount": 6,
+      "category": "other_exp",
+      "note": "借充电宝",
+      "date": "2026-03-17T19:55:14.999Z",
+      "createdAt": 1776518451287,
+      "source": "import"
+    }
+  ],
+  "budgets": {},
+  "exportedAt": "2026-04-18T13:20:51.121Z",
+  "meta": {
+    "source": "1-3月份账单.xlsx",
+    "totalRecords": 166,
+    "totalExpense": 187953.6799999999,
+    "unmappedCategories": []
+  }
+}
