@@ -207,7 +207,7 @@ const App = {
                 ${r.note ? '<div class="bill-note">' + this.escapeHtml(r.note) + '</div>' : ''}
               </div>
               <div class="bill-amount ${r.type}">${r.type === 'expense' ? '-' : '+'}¥${r.amount.toFixed(2)}</div>
-              <div class="bill-delete" onclick="event.stopPropagation(); App.deleteRecord('${r.id}')">删除</div>
+              <button class="bill-delete" onclick="event.stopPropagation(); App.deleteRecord('${r.id}')">✕</button>
             </div>`;
           }).join('')}
         </div>`;
